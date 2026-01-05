@@ -47,6 +47,7 @@ INSTALLED_APPS = [
     'corsheaders',
     'django_filters',
     'users',
+    'tasks',
 ]
 
 MIDDLEWARE = [
@@ -79,6 +80,10 @@ TEMPLATES = [
 
 WSGI_APPLICATION = "comfig.wsgi.application"
 
+
+AUTHENTICATION_BACKENDS = [
+    'django.contrib.auth.backends.ModelBackend',  # Это обязательно!
+]
 
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
